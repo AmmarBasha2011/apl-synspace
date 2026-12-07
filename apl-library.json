@@ -2,7 +2,7 @@
   "name": "synspace",
   "package": "synspace",
   "version": "1.0.0",
-  "title": "مكتبة synspace — مكتبة synspace للغة APL للغة APL",
+  "title": "مكتبة synspace للغة APL",
   "description": "مكتبة synspace للغة APL. كلمات عربية للغة APL تلف حزمة synspace.",
   "entry": "synspace_funcs.py",
   "license": "PSF-2.0",
